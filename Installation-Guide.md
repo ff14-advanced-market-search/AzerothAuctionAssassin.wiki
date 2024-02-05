@@ -35,6 +35,11 @@ https://www.patreon.com/indopan
 
 <img width="633" alt="image" src="https://github.com/ff14-advanced-market-search/mega-alerts/assets/17516896/595fee57-e0db-4910-995d-5b5ae48190a2">
 
+<img width="1396" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/f1659009-e10a-4883-919e-89728164ebf5">
+
+<img width="1395" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/fc3cbecb-54e9-49ba-b63e-f7a8ee0efcd7">
+
+
 # Item Selection
 
 Note the separate areas of the GUI app:
