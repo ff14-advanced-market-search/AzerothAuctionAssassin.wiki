@@ -1,0 +1,30 @@
+To install open a command line and run: 
+
+```
+git clone https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin.git
+cd AzerothAuctionAssassin
+pip install -r requirements.txt
+```
+
+Then you can run the code with:
+
+```
+python AzerothAuctionAssassin.py
+```
+
+_______
+
+If you still get errors about not having python packages or not being able to import packages install them directly:
+
+```
+python -m pip install certifi
+python -m pip install charset-normalizer
+python -m pip install idna
+python -m pip install PyQt5
+python -m pip install PyQt5-Qt5
+python -m pip install PyQt5-sip
+python -m pip install requests
+python -m pip install tenacity
+python -m pip install urllib3
+python -m pip install pandas
+```
