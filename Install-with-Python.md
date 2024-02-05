@@ -12,6 +12,12 @@ Then you can run the code with:
 python AzerothAuctionAssassin.py
 ```
 
+You can update to the latest versions by running the following inside your `AzerothAuctionAssassin` folder:
+
+```
+git pull
+```
+
 _______
 
 If you still get errors about not having python packages or not being able to import packages install them directly:
