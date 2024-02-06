@@ -18,6 +18,12 @@ You can update to the latest versions by running the following inside your `Azer
 git pull
 ```
 
+You can also run the mega-alerts directly if you want to set up your files manually.
+
+```
+python mega_alerts.py
+```
+
 _______
 
 If you still get errors about not having python packages or not being able to import packages install them directly:
