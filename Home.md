@@ -1,10 +1,14 @@
 Welcome to the AzerothAuctionAssassin wiki!
 
-Guides:
+AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
 - [How to add items to snipe](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Item-Selection-Guide)
 - [How to update the app](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-update)
 - [How to make multiple scan profiles and run at the same time](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-create-profiles-and-run-more-than-1-scan-at-the-same-time)
+
+Game guides:
+- [Main guide page for all our tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki)
+- [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 
 Optional Guides:
 - [Installation with python](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Install-with-Python)
