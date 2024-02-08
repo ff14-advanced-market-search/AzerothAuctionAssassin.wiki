@@ -10,6 +10,6 @@ All of your data is stored in the `AzerothAuctionAssassinData` folder. As long a
 
 # If the version doesn't update?
 
-If it doesn't update then go into your: `C:\Users\YOURUSERNAME\AppData\Local` and delete the `AzerothAuctionAssassinData` folder.
+If it doesn't update then go into your: `C:\Users\YOURUSERNAME\AppData\Local` and delete the `AzerothAuctionAssassinData` folder.  This will erase all older versions.
 
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/ae038676-8b4e-457f-8ed3-25e94376d611)
