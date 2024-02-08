@@ -7,3 +7,9 @@ To update AAA or change versions, please follow these steps:
 3. Place the newly downloaded version of `AzerothAuctionAssassin.exe` into the same folder where the old version used to be.
 
 All of your data is stored in the `AzerothAuctionAssassinData` folder. As long as you keep this folder intact, your data will be seamlessly used by the new version of the app you just downloaded.
+
+# If the version doesn't update?
+
+If it doesn't update then go into your: `C:\Users\YOURUSERNAME\AppData\Local` and delete the `AzerothAuctionAssassinData` folder.
+
+![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/ae038676-8b4e-457f-8ed3-25e94376d611)
