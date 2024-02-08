@@ -1,4 +1,8 @@
-# Item Selection
+[View all the video guides here!](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides)
+
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/512f3497-9509-4504-ba73-7fdf8ef83b72
+
+# Old - Item Selection (still works tho)
 
 Note the separate areas of the GUI app:
 
