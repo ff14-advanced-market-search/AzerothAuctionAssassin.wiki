@@ -4,11 +4,11 @@ Welcome to the AzerothAuctionAssassin wiki!
 
 [Video Guides](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides) include:
 
-1. Installation
-2. Setting up the App
-3. Adding items to your snipe list
-4. Importing item lists from PBS
-5. Importing item lists from [AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin)
+1. [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#1---installing-aaa)
+2. [Setting up the App](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#2---how-to-get-info-for-application-settings)
+3. [Adding items to your snipe list](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#2---how-to-get-info-for-application-settings)
+4. [Importing item lists from PBS](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#4---optional-import-pbs-item-list)
+5. [Importing item lists from AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#4---optional-import-pbs-item-list)
 
 ### AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
