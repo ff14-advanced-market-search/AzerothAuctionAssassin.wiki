@@ -1,0 +1,21 @@
+# 1 - Installing AAA
+
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/26216a9d-acff-4e1b-82e3-b5d12f769207
+
+# 2 - How to get info for Application Settings
+
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/6eed480a-a708-48ba-bac7-39a3e461c0a9
+
+# 3 - Adding Items, Pets and ILVL items to snipe
+
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/69f1589c-067f-431b-89d4-e2051b975f7e
+
+# 4 - Optional Import PBS item list
+
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/a8d8980f-11f2-4c35-aee1-431731b357c7
+
+# 5 - Optional import AAA data and snipe ilvl
+
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/d244a5b3-c8d0-4ea2-a073-c8e083c819a5
+
+
