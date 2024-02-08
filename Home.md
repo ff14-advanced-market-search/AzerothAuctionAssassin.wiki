@@ -12,3 +12,4 @@ Game guides:
 
 Optional Guides:
 - [Installation with python](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Install-with-Python)
+- [Note on upload times](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Note-on-upload-times)
