@@ -1,8 +1,12 @@
 # Installation
 
-1. Download the App: [Windows Releases](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/)
+1. Download the App from our releases page: [Windows Releases](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/)
 
-2. [Setup a discord channel with a webhook url for sending the alert messages](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) You will use this for the `MEGA_WEBHOOK_URL` later on.
+<img width="593" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/5371a41d-4d93-4ff1-a876-e5f28c050516">
+
+2. [Setup a discord channel with a webhook url for sending the alert messages](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
+
+<img width="1042" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/b611d07f-c9d3-4857-a707-ddbb491d498d">
 
 3. Go to the [Saddlebag Exchange Discord](https://discord.gg/SYv8854Tbr) and generate a token with the command `/wow auctionassassintoken`.  Only available for Super Fancy and Elite [Patreon Supporters](https://www.patreon.com/indopan).
 
