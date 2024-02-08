@@ -1,5 +1,9 @@
 Welcome to the AzerothAuctionAssassin wiki!
 
+Video Guides and Tutorials:
+
+- [Video Guides](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides)
+
 AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
 - [How to add items to snipe](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Item-Selection-Guide)
