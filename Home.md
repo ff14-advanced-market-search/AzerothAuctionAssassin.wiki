@@ -15,6 +15,7 @@ Welcome to the AzerothAuctionAssassin wiki!
 - [How to update the app](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-update)
 - [How to make multiple scan profiles and run at the same time](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-create-profiles-and-run-more-than-1-scan-at-the-same-time)
 - [What does Discount Percent mean?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/What-does-the-Discount-Percent-mean%3F)
+- [How to remove realms you don't want to see?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-remove-realms-you-don't-want-to-see%3F)
 
 ### Game guides:
 - [Main guide page for all our tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki)
