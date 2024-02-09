@@ -10,6 +10,6 @@ Open the file in a notepad, sublime text or another text editor:
 
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/70042e10-016c-4259-abec-5b331495c203)
 
-Remove the realms that you don't want to see and ask chatgpt to make sure you have valid json, here we can reduce the scan to just the `Wild Growth` realm:
+Remove the realms that you don't want to see and ask [chatgpt](https://chat.openai.com/chat) to make sure you have valid JSON, here we can reduce the scan to just the `Wild Growth` realm:
 
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/7179e17b-50d2-41e3-b76b-2271f284d5d1)
