@@ -2,7 +2,7 @@
 
 Our price recommendations fill in a default price if you need help deciding what to snipe for. This value is optional and you can change it however you want. It does not change how the alerts run at all.
 
-You will see this value under `Application Settings`.  What it means is that a **smaller number** recommends a **smaller price** and a better deal! This is not the number you have to use, its just there to give you an idea of what price you **might** want to use.
+You will see this value under `Application Settings`.  What it means is that a `smaller number` recommends a `smaller price` and a better deal! This is not the number you have to use, its just there to give you an idea of what price you **might** want to use.
 
 <img width="506" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/a1a60452-95c1-4560-b452-3a797487f9ed">
 
