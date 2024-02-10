@@ -4,7 +4,7 @@ You will see this value under `Application Settings`
 
 <img width="479" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/e671327c-30d6-4124-a7cb-c3176cc2e238">
 
-Here we have 90 selected so we will look for a 90% discount.
+Here we have 10 selected so we will look for a 10% of the normal average price.
 
 For example the `Design: Elemental Lariat` is on average worth around 2 million:
 
@@ -12,7 +12,7 @@ https://saddlebagexchange.com/wow/item-data/194641
 
 <img width="920" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/c3ef2684-5ace-4001-a7d1-1e1fd1d75e57">
 
-If its worth 2 million then the app will recommend a 90% discount which is close to 200k: 
+If its worth 2 million then the app will recommend 10% of normal price which is close to 200k (considering 5% ah tax): 
 
 <img width="253" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/f15398fb-bfcb-4f7f-abe7-e43ad21f83f5">
 
