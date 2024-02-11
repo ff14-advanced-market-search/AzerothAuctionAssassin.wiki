@@ -25,3 +25,9 @@
 <img width="1395" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/fc3cbecb-54e9-49ba-b63e-f7a8ee0efcd7">
 
 Now you are ready just click the app to open and install (might be slow on first install).
+
+# Where to put these?
+
+Go to `Application Settings` and add them in then you are ready to start searching:
+
+<img width="742" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/7bbef04f-7f67-4654-91cb-8561d8af00e8">
