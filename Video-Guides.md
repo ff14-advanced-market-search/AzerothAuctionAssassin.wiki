@@ -14,6 +14,8 @@ https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/175
 
 # 4 - Optional Import PBS item list
 
+You can get the PBS addon to make this list here: https://www.curseforge.com/wow/addons/point-blank-sniper
+
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/a8d8980f-11f2-4c35-aee1-431731b357c7
 
 # 5 - Optional import AAA data and snipe ilvl
