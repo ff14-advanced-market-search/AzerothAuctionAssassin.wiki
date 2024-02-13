@@ -6,11 +6,12 @@ https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/175
 
 **NOTE:** the `/wow auctionassassintoken` command is only for `Super Fancy` and `Elite` [Patreon subscribers](https://www.patreon.com/indopan).  
 
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/6eed480a-a708-48ba-bac7-39a3e461c0a9
+
 If you would like to try free for 3 days you can run the `/free-trial` command to get a token:
 
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/31177771-5425-42fc-bb9e-85ec2da666b3)
 
-https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/6eed480a-a708-48ba-bac7-39a3e461c0a9
 
 # 3 - Adding Items, Pets and ILVL items to snipe
 
