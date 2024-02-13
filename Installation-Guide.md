@@ -14,6 +14,10 @@
 
 <img width="564" alt="Screenshot 2024-01-28 at 2 54 48 PM" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/256c05fd-1efe-4f82-add9-c8fa11169d6c">
 
+If you would like to try free for 3 days you can run the `/free-trial` command to get a token:
+
+![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/31177771-5425-42fc-bb9e-85ec2da666b3)
+
 4. Go to https://develop.battle.net/access/clients and create a client, get the blizzard oauth client and secret ids.  You will use these values for the `WOW_CLIENT_ID` and `WOW_CLIENT_SECRET` later on.
 
 <img width="1304" alt="image" src="https://github.com/ff14-advanced-market-search/mega-alerts/assets/17516896/e954289a-ccbc-4afb-9f66-897bbc68f677">
