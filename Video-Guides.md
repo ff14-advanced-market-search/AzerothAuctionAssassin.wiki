@@ -4,7 +4,11 @@ https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/175
 
 # 2 - How to get info for Application Settings
 
-**NOTE:** the `/wow auctionassassintoken` command is only for `Super Fancy` and `Elite` [Patreon subscribers](https://www.patreon.com/indopan), but dm us on discord in [#request-free-trials](https://discord.com/channels/973380473281724476/1047198406692585584) and we will make you a 14 day token.
+**NOTE:** the `/wow auctionassassintoken` command is only for `Super Fancy` and `Elite` [Patreon subscribers](https://www.patreon.com/indopan).  
+
+If you would like to try free for 3 days you can run the `/free-trial` command to get a token:
+
+![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/31177771-5425-42fc-bb9e-85ec2da666b3)
 
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/6eed480a-a708-48ba-bac7-39a3e461c0a9
 
