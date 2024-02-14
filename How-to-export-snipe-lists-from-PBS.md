@@ -1,5 +1,7 @@
 FYI these lists actually come from [Auctionator](https://www.curseforge.com/wow/addons/auctionator) you dont actually need PBS for this.
 
+Heres an example you can try: [pbs-list.txt](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/files/14284775/pbs-list.txt)
+
 ![1](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/850c244b-575b-49d8-bc4c-0a9fd5afd6b7)
 ![2](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/d72ebd88-2f74-4d66-b346-d7642e7e58d4)
 ![3](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/312d5eca-85a3-4e92-90a6-edb000013ae0)
