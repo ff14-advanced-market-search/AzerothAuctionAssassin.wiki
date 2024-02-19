@@ -21,6 +21,10 @@ https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/175
 
 You can get the PBS addon to make this list here: https://www.curseforge.com/wow/addons/point-blank-sniper
 
+Note that it still works the same as the video but we moved the button into the `Items` page:
+
+<img width="734" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/fd4f8478-7a43-479b-a9c9-9507dfc6ca4f">
+
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/a8d8980f-11f2-4c35-aee1-431731b357c7
 
 # 5 - Optional import AAA data and snipe ilvl
