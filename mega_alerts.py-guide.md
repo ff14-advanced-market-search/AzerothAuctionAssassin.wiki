@@ -30,7 +30,7 @@ cohenaj194/mega-alerts:1.1
 cohenaj194/mega-alerts:1.0
 ```
 
-Last Stable Version: `1.7`
+Last Stable Version: `1.9`
 
 # Table of contents
 1. [Alert Example](#alert-example)
