@@ -1,5 +1,7 @@
 Welcome to the AzerothAuctionAssassin wiki!
 
+- [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
+
 ### Video Guides and Tutorials:
 
 [Video Guides](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides) include:
