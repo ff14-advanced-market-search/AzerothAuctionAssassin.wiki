@@ -30,5 +30,6 @@ Welcome to the AzerothAuctionAssassin wiki!
 - [Note on upload times](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Note-on-upload-times)
 
 ### Media
-- [wowhead](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
+- [wowhead 1](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
+- [wowhead 2](https://www.wowhead.com/news/saddlebag-exchange-spotlight-wowhead-economy-weekly-wrap-up-286-333911)
 - [icy veins](https://www.icy-veins.com/forums/topic/77444-azeroth-auction-assassin-discount-sniper-app/)
