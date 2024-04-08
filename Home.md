@@ -28,3 +28,7 @@ Welcome to the AzerothAuctionAssassin wiki!
 - [Installation with python](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Install-with-Python)
 - [How to find items by item id](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Item-Selection-Guide)
 - [Note on upload times](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Note-on-upload-times)
+
+### Media
+- [wowhead](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
+- [icy veins](https://www.icy-veins.com/forums/topic/77444-azeroth-auction-assassin-discount-sniper-app/)
