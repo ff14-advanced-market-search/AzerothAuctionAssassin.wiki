@@ -1,8 +1,14 @@
 # 1 - Installing AAA
 
+[Written Guide](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#installation)
+
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/26216a9d-acff-4e1b-82e3-b5d12f769207
 
 # 2 - How to get info for Application Settings
+
+- [Get discord url](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#2-setup-a-discord-channel-with-a-webhook-url-for-sending-the-alert-messages)
+- [Get AAA token](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#3-go-to-the-saddlebag-exchange-discord-and-generate-a-token-with-the-command-wow-auctionassassintoken--only-available-for-super-fancy-and-elite-patreon-supporters)
+- [Get WoW Client ID and Secret](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#4-go-to-httpsdevelopbattlenetaccessclients-and-create-a-client-get-the-blizzard-oauth-client-and-secret-ids--you-will-use-these-values-for-the-wow_client_id-and-wow_client_secret-later-on)
 
 **NOTE:** the `/wow auctionassassintoken` command is only for `Super Fancy` and `Elite` [Patreon subscribers](https://www.patreon.com/indopan).  Type this out or click the links in the [bot-commands](https://discord.com/channels/973380473281724476/1062015833473286184) channel, do not copy and paste the bot wont pick that up. 
 
