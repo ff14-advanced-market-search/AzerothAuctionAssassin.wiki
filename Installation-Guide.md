@@ -1,14 +1,14 @@
 # Installation
 
-1. Download the App from our releases page: [Windows Releases](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/)
+## 1. Download the App from our releases page: [Windows Releases](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/)
 
 <img width="593" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/5371a41d-4d93-4ff1-a876-e5f28c050516">
 
-2. [Setup a discord channel with a webhook url for sending the alert messages](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
+## 2. [Setup a discord channel with a webhook url for sending the alert messages](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
 
 <img width="1042" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/b611d07f-c9d3-4857-a707-ddbb491d498d">
 
-3. Go to the [Saddlebag Exchange Discord](https://discord.gg/SYv8854Tbr) and generate a token with the command `/wow auctionassassintoken`.  Only available for Super Fancy and Elite [Patreon Supporters](https://www.patreon.com/indopan).
+## 3. Go to the [Saddlebag Exchange Discord](https://discord.gg/SYv8854Tbr) and generate a token with the command `/wow auctionassassintoken`.  Only available for Super Fancy and Elite [Patreon Supporters](https://www.patreon.com/indopan).
 
 <img width="544" alt="Screenshot 2024-01-28 at 2 54 35 PM" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/87d38aeb-012b-4693-9a22-004a7de1ae11">
 
@@ -18,7 +18,7 @@ If you would like to try free for 3 days you can run the `/free-trial` command t
 
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/31177771-5425-42fc-bb9e-85ec2da666b3)
 
-4. Go to https://develop.battle.net/access/clients and create a client, get the blizzard oauth client and secret ids.  You will use these values for the `WOW_CLIENT_ID` and `WOW_CLIENT_SECRET` later on.
+## 4. Go to https://develop.battle.net/access/clients and create a client, get the blizzard oauth client and secret ids.  You will use these values for the `WOW_CLIENT_ID` and `WOW_CLIENT_SECRET` later on.
 
 <img width="1304" alt="image" src="https://github.com/ff14-advanced-market-search/mega-alerts/assets/17516896/e954289a-ccbc-4afb-9f66-897bbc68f677">
 
@@ -30,7 +30,7 @@ If you would like to try free for 3 days you can run the `/free-trial` command t
 
 Now you are ready just click the app to open and install (might be slow on first install).
 
-# Where to put these?
+## Where to put these?
 
 Go to `Application Settings` and add them in then you are ready to start searching:
 
