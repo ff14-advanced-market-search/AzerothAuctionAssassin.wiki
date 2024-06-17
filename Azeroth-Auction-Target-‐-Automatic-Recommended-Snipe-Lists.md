@@ -23,7 +23,7 @@ Go to the **Recommendations** page and select what you want to snipe.  Here we l
 
 <img width="1491" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/f345754f-5021-4905-a13c-46bb1df529d7">
 
-This will then create a list of items and prices that match that.  Click the `Save Data` button to **overwrite** your `desired_items.json` and make a new snipe list!  
+This will then create a list of items and prices that match that.  Click the `Save Data` button to **overwrite** your `desired_items.json` and make a new snipe list!  Then just start up your AAA app and it will find the new snipe list (you will need to close out and restart AAA when using AAT).
 
 **Note:** This is for beginners who don't know what to snipe or for the start of an expansion.  It will erase your old `desired_items.json` for AAA, but your old item lists are automatically saved to the `AzerothAuctionAssassinData/backups` folder and you can find them all there.
 
