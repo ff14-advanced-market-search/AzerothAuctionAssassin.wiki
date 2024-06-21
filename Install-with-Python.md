@@ -1,3 +1,8 @@
+First open a terminal (think of it like a macro for your computer).
+
+- [Windows](https://www.youtube.com/watch?v=Sv38GGoPcoI)
+- [Mac](https://www.youtube.com/watch?v=Lx0_MuvzBDo)
+
 To install open a command line and run: 
 
 ```
