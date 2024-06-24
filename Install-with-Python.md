@@ -3,6 +3,11 @@ First open a terminal (think of it like a macro for your computer).
 - [Windows](https://www.youtube.com/watch?v=Sv38GGoPcoI)
 - [Mac](https://www.youtube.com/watch?v=i21v35DqAYs)
 
+Required software (with guides on installation):
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [Python](https://www.python.org/downloads/)
+- [Python Pip](https://pip.pypa.io/en/stable/installation/)
+
 To install open a command line and run: 
 
 ```
