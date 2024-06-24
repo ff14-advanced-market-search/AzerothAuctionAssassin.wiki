@@ -12,6 +12,10 @@ Welcome to the AzerothAuctionAssassin wiki!
 4. [Importing item lists from PBS](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#4---optional-import-pbs-item-list)
 5. [Importing item lists from AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#5---optional-import-aaa-data-and-snipe-ilvl)
 
+If this doesn't work then try the python installation:
+- [Installation with python](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Install-with-Python)
+
+
 ### AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
 - [How to update the app](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-update)
@@ -25,7 +29,6 @@ Welcome to the AzerothAuctionAssassin wiki!
 - [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
 
 ### Optional Guides:
-- [Installation with python](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Install-with-Python)
 - [How to find items by item id](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Item-Selection-Guide)
 - [Note on upload times](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Note-on-upload-times)
 - [Latest MacOS Build](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/tag/v1.0.17.2)
