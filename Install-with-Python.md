@@ -1,3 +1,5 @@
+## Python
+
 First open a terminal (think of it like a macro for your computer).
 
 - [Windows](https://www.youtube.com/watch?v=Sv38GGoPcoI)
@@ -50,3 +52,10 @@ python -m pip install tenacity
 python -m pip install urllib3
 python -m pip install pandas
 ```
+
+## Docker
+
+You can also run this on a linux server with docker using the container `cohenaj194/azerothauctionassassin`, we will update the guides soon but they are similar to the legacy mega alerts tool: 
+
+
+https://github.com/ff14-advanced-market-search/mega-alerts?tab=readme-ov-file#different-ways-docker
