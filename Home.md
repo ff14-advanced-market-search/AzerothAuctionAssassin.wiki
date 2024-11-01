@@ -23,6 +23,7 @@ If this doesn't work then try the python installation:
 - [What does Discount Percent mean?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/What-does-the-Discount-Percent-mean%3F)
 - [How to remove realms you don't want to see?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-remove-realms-you-don't-want-to-see%3F)
 - [How to get a snipe list from PBS / Auctionator](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-export-snipe-lists-from-PBS)
+- [AzerothAuctionTarget](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Azeroth-Auction-Target-%E2%80%90-Automatic-Recommended-Snipe-Lists)
 
 ### Game guides:
 - [Main guide page for all our tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki)
