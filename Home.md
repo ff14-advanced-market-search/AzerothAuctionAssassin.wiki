@@ -19,12 +19,11 @@ If this doesn't work then try the python installation:
 ### AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
 - [How to update the app](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-update)
-- [How to convert PBS lists to AAA]()
+- [How to convert PBS lists to AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Import-PBS-lists-to-AAA)
 - [How to import TSM lists into AAA](https://www.curseforge.com/wow/addons/aaatransformer)
 - [How to make multiple scan profiles and run at the same time](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-create-profiles-and-run-more-than-1-scan-at-the-same-time)
 - [What does Discount Percent mean?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/What-does-the-Discount-Percent-mean%3F)
 - [How to remove realms you don't want to see?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-remove-realms-you-don't-want-to-see%3F)
-- [How to get a snipe list from PBS / Auctionator](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-export-snipe-lists-from-PBS)
 - [AzerothAuctionTarget](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Azeroth-Auction-Target-%E2%80%90-Automatic-Recommended-Snipe-Lists)
 - [How to fix CPU or Memory Issues](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-fix-CPU-or-Memory-issues)
 
