@@ -25,7 +25,7 @@ https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/175
 
 # 4 - Optional Import PBS item list
 
-[Written guide here](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-export-snipe-lists-from-PBS)
+[Written guide here](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Import-PBS-lists-to-AAA)
 
 You can get the PBS addon to make this list here: https://www.curseforge.com/wow/addons/point-blank-sniper
 
