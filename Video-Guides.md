@@ -2,6 +2,9 @@
 
 [View our new guide by Boophie on youtube!](https://www.youtube.com/watch?v=BbP7NTPohIU)
 
+[![YouTube Video](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
+
+
 # Old Guides
 
 These were done on an older version of AAA but they still work great and get the basic idea across.
