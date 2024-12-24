@@ -4,6 +4,8 @@
 
 # Old Guides
 
+These were done on an older version of AAA but they still work great and get the basic idea across.
+
 ## 1 - Installing AAA
 
 [Written Guide](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#installation)
