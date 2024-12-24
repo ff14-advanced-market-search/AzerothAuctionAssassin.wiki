@@ -1,10 +1,16 @@
-# 1 - Installing AAA
+# New Boophie Guide
+
+[View our new guide by Boophie on youtube!](https://www.youtube.com/watch?v=BbP7NTPohIU)
+
+# Old Guides
+
+## 1 - Installing AAA
 
 [Written Guide](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#installation)
 
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/26216a9d-acff-4e1b-82e3-b5d12f769207
 
-# 2 - How to get info for Application Settings
+## 2 - How to get info for Application Settings
 
 - [Get discord url](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#2-setup-a-discord-channel-with-a-webhook-url-for-sending-the-alert-messages)
 - [Get AAA token](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide#3-go-to-the-saddlebag-exchange-discord-and-generate-a-token-with-the-command-wow-auctionassassintoken--only-available-for-super-fancy-and-elite-patreon-supporters)
@@ -19,11 +25,11 @@ If you would like to try free for 3 days you can run the `/free-trial` command t
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/31177771-5425-42fc-bb9e-85ec2da666b3)
 
 
-# 3 - Adding Items, Pets and ILVL items to snipe
+## 3 - Adding Items, Pets and ILVL items to snipe
 
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/69f1589c-067f-431b-89d4-e2051b975f7e
 
-# 4 - Optional Import PBS item list
+## 4 - Optional Import PBS item list
 
 [Written guide here](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Import-PBS-lists-to-AAA)
 
@@ -39,7 +45,7 @@ Note that it still works the same as the video but we moved the button into the 
 
 <img width="734" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/fd4f8478-7a43-479b-a9c9-9507dfc6ca4f">
 
-# 5 - Optional import AAA data and snipe ilvl
+## 5 - Optional import AAA data and snipe ilvl
 
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/d244a5b3-c8d0-4ea2-a073-c8e083c819a5
 
