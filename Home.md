@@ -8,6 +8,7 @@ Welcome to the AzerothAuctionAssassin wiki!
 [Video Guides](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides) include:
 
 1. [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#1---installing-aaa)
+1.1 [How to install on MacOS](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-install-in-MacOS)
 2. [Setting up the App](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#2---how-to-get-info-for-application-settings)
 3. [Adding items to your snipe list](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#3---adding-items-pets-and-ilvl-items-to-snipe)
 4. [Importing item lists from PBS](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#4---optional-import-pbs-item-list)
@@ -35,7 +36,6 @@ If this doesn't work then try the python installation:
 ### Optional Guides:
 - [How to find items by item id](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Item-Selection-Guide)
 - [Note on upload times](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Note-on-upload-times)
-- [Latest MacOS Build](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/tag/v1.0.17.2)
 
 ### Media
 - [wowhead 1](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
