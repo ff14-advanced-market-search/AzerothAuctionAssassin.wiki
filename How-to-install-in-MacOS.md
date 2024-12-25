@@ -1,3 +1,9 @@
+## Overview
+
+Follow these steps below to open the `AzerothAuctionAssassin-macOS` app then continue with the normal [Installation steps.](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#1---installing-aaa)
+
+## How to install on mac
+
 1. [Download latest release here](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/latest)
 
 	<img width="381" alt="image" src="https://github.com/user-attachments/assets/f15a9f9f-1a1b-44ba-9fce-c4aa7d27cb08" />
