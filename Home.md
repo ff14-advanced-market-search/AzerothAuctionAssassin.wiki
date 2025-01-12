@@ -9,8 +9,6 @@ Welcome to the AzerothAuctionAssassin wiki!
 
 [Video Guides](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides) include:
 
-[![YouTube Video](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
-
 1. [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#1---installing-aaa)
 1.1 [How to install on MacOS](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-install-in-MacOS)
 2. [Setting up the App](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#2---how-to-get-info-for-application-settings)
@@ -20,7 +18,6 @@ Welcome to the AzerothAuctionAssassin wiki!
 
 If this doesn't work then try the python installation:
 - [Installation with python](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Install-with-Python)
-
 
 ### AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
@@ -32,6 +29,12 @@ If this doesn't work then try the python installation:
 - [How to remove realms you don't want to see?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-remove-realms-you-don't-want-to-see%3F)
 - [AzerothAuctionTarget](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Azeroth-Auction-Target-%E2%80%90-Automatic-Recommended-Snipe-Lists)
 - [How to fix CPU or Memory Issues](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-fix-CPU-or-Memory-issues)
+
+### YouTube Guides
+
+[![How to install](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
+
+[<img width="500" alt="Screenshot 2025-01-12 at 12 31 57 PM" src="https://github.com/user-attachments/assets/3b96a1f0-91a9-4e13-a86a-f255ce8c1ae9" />](https://www.youtube.com/watch?v=7mtAEN6HUN0)
 
 ### Game guides:
 - [Main guide page for all our tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki)
