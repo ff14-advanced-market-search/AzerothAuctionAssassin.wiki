@@ -1,11 +1,15 @@
 Welcome to the AzerothAuctionAssassin wiki!
 
+### General Guides
+
 - [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
 - [Why do I get security warnings when I download and run AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Why-do-I-get-security-warnings-when-I-download-and-run-AAA)
 
 ### Video Guides and Tutorials:
 
 [Video Guides](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides) include:
+
+[![YouTube Video](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
 
 1. [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Video-Guides#1---installing-aaa)
 1.1 [How to install on MacOS](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-install-in-MacOS)
