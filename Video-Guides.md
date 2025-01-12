@@ -33,6 +33,7 @@ If you would like to try free for 3 days you can run the `/free-trial` command t
 ## 3 - Adding Items, Pets and ILVL items to snipe
 
 [<img width="500" alt="Screenshot 2025-01-12 at 12 31 57 PM" src="https://github.com/user-attachments/assets/3b96a1f0-91a9-4e13-a86a-f255ce8c1ae9" />](https://www.youtube.com/watch?v=7mtAEN6HUN0)
+
 https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/69f1589c-067f-431b-89d4-e2051b975f7e
 
 ## 4 - Optional Import PBS item list
