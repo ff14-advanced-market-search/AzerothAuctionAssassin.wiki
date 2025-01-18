@@ -4,6 +4,7 @@ Welcome to the AzerothAuctionAssassin wiki!
 
 - [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
 - [Why do I get security warnings when I download and run AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Why-do-I-get-security-warnings-when-I-download-and-run-AAA)
+- [How to contact support and get help](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-contact-support-and-get-help)
 
 ### Video Guides and Tutorials:
 
