@@ -37,6 +37,9 @@ If this doesn't work then try the python installation:
 
 [<img width="500" alt="Screenshot 2025-01-12 at 12 31 57 PM" src="https://github.com/user-attachments/assets/3b96a1f0-91a9-4e13-a86a-f255ce8c1ae9" />](https://www.youtube.com/watch?v=7mtAEN6HUN0)
 
+- [How to make snipe lists for raid BOEs](https://www.youtube.com/watch?v=bkL2oDymA9o)
+- [How to make snipe lists for new pets](https://www.youtube.com/watch?v=VdJ4MfGzUiM)
+
 ### Game guides:
 - [Main guide page for all our tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki)
 - [TLDR; How to make gold cross realm trading](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/TLDR:-How-to-earn-gold-with-cross-realm-trading)
