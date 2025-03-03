@@ -30,7 +30,7 @@ You can update to the latest versions by running the following inside your `Azer
 git pull
 ```
 
-You can also run the mega-alerts directly if you want to set up your files manually.
+You can also run the mega-alerts directly for free if you want to set up your files manually.
 
 ```
 python mega_alerts.py
