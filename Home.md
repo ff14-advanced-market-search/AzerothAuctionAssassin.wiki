@@ -47,6 +47,7 @@ If this doesn't work then try the python installation:
 ### Optional Guides:
 - [How to find items by item id](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Item-Selection-Guide)
 - [Note on upload times](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Note-on-upload-times)
+- [AAA dev docs](https://deepwiki.com/ff14-advanced-market-search/AzerothAuctionAssassin)
 
 ### Media
 - [wowhead 1](https://www.wowhead.com/news/azeroth-auction-assassin-new-ah-sniper-tool-wowhead-economy-weekly-wrap-up-314-337662)
