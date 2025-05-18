@@ -1,5 +1,16 @@
 Welcome to the AzerothAuctionAssassin wiki!
 
+
+### YouTube Guides
+
+[![How to install](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
+
+[<img width="500" alt="Screenshot 2025-01-12 at 12 31 57 PM" src="https://github.com/user-attachments/assets/3b96a1f0-91a9-4e13-a86a-f255ce8c1ae9" />](https://www.youtube.com/watch?v=7mtAEN6HUN0)
+
+- [How to make snipe lists for raid BOEs](https://www.youtube.com/watch?v=bkL2oDymA9o)
+- [How to make snipe lists for new pets](https://www.youtube.com/watch?v=VdJ4MfGzUiM)
+
+
 ### General Guides
 
 - [How to attach your discord user to your patreon user](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki/How-to-attach-your-discord-user-to-your-patreon-user)
@@ -30,15 +41,6 @@ If this doesn't work then try the python installation:
 - [How to remove realms you don't want to see?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-remove-realms-you-don't-want-to-see%3F)
 - [AzerothAuctionTarget](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Azeroth-Auction-Target-%E2%80%90-Automatic-Recommended-Snipe-Lists)
 - [How to fix CPU or Memory Issues](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-fix-CPU-or-Memory-issues)
-
-### YouTube Guides
-
-[![How to install](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
-
-[<img width="500" alt="Screenshot 2025-01-12 at 12 31 57 PM" src="https://github.com/user-attachments/assets/3b96a1f0-91a9-4e13-a86a-f255ce8c1ae9" />](https://www.youtube.com/watch?v=7mtAEN6HUN0)
-
-- [How to make snipe lists for raid BOEs](https://www.youtube.com/watch?v=bkL2oDymA9o)
-- [How to make snipe lists for new pets](https://www.youtube.com/watch?v=VdJ4MfGzUiM)
 
 ### Game guides:
 - [Main guide page for all our tools](https://github.com/ff14-advanced-market-search/saddlebag-with-pockets/wiki)
