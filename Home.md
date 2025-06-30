@@ -33,6 +33,7 @@ If this doesn't work then try the python installation:
 
 ### AAA Guides:
 - [Installation](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Installation-Guide)
+- [How to snipe wow tokens?](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-snipe-wow-tokens%3F)
 - [How to update the app](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/How-to-update)
 - [How to convert PBS lists to AAA](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/wiki/Import-PBS-lists-to-AAA)
 - [How to import TSM lists into AAA](https://www.curseforge.com/wow/addons/aaatransformer)
