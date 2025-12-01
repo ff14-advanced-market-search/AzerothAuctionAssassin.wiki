@@ -9,3 +9,7 @@ Now copy this folder, rename it, edit the config info in the app and run your se
 ![image](https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/713deab2-764c-492a-8d8a-7b5647231698)
 
 Eventually we will make it so you only need 1 app. For now just do this.
+
+---
+
+**Note:** You can only run one AAA 2.x.x at the moment. If you want to scan both EU and NA you either need 2 computers or you have to run one AAA 2.x.x and one 1.6
