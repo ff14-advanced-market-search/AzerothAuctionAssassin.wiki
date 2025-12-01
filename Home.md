@@ -3,12 +3,24 @@ Welcome to the AzerothAuctionAssassin wiki!
 
 ### YouTube Guides
 
+#### How to Install
+
 [![How to install](https://img.youtube.com/vi/BbP7NTPohIU/0.jpg)](https://www.youtube.com/watch?v=BbP7NTPohIU)
+
+#### How to Make Snipe Lists
 
 [<img width="500" alt="Screenshot 2025-01-12 at 12 31 57 PM" src="https://github.com/user-attachments/assets/3b96a1f0-91a9-4e13-a86a-f255ce8c1ae9" />](https://www.youtube.com/watch?v=7mtAEN6HUN0)
 
+#### AAA 2.0.0 UI
+
+[<img height="500" alt="Saddlebag-Gold-Capped" src="https://github.com/user-attachments/assets/649eced4-09ef-49f3-9da2-2259a3ef5f41" />](https://www.youtube.com/watch?v=uBrrO8rLDSA)
+
+#### Raw Video Links
+
+- [AAA 2.0.0](https://www.youtube.com/watch?v=uBrrO8rLDSA)
 - [How to make snipe lists for raid BOEs](https://www.youtube.com/watch?v=bkL2oDymA9o)
 - [How to make snipe lists for new pets](https://www.youtube.com/watch?v=VdJ4MfGzUiM)
+
 
 
 ### General Guides
