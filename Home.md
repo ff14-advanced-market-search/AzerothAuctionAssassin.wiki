@@ -13,7 +13,7 @@ Welcome to the AzerothAuctionAssassin wiki!
 
 #### AAA 2.0.0 UI
 
-[<img height="500" alt="Saddlebag-Gold-Capped" src="https://github.com/user-attachments/assets/649eced4-09ef-49f3-9da2-2259a3ef5f41" />](https://www.youtube.com/watch?v=uBrrO8rLDSA)
+[<img width="500" alt="Saddlebag-Gold-Capped" src="https://github.com/user-attachments/assets/649eced4-09ef-49f3-9da2-2259a3ef5f41" />](https://www.youtube.com/watch?v=uBrrO8rLDSA)
 
 #### Raw Video Links
 
