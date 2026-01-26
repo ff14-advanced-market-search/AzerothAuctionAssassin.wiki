@@ -14,4 +14,4 @@ Eventually we will make it so you only need 1 app. For now just do this.
 
 **Note:** You can only run one AAA 2.x.x at the moment. If you want to scan both EU and NA you either need 2 computers or you have to run one AAA 2.x.x and one 1.6
 
-https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/tag/v1.6.1
+https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/releases/tag/v1.6.2
