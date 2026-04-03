@@ -1,6 +1,6 @@
-<details>
-<title>depreciated</title>
+depreciated and removed 
 
+<details>
 
 # Automatic Recommended Snipe Lists
 
