@@ -1,3 +1,7 @@
+<details>
+<title>depreciated</title>
+
+
 # Automatic Recommended Snipe Lists
 
 <img width="550" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/e3edb31c-4a5a-41c6-a73b-46d9e0adda0f">
@@ -30,3 +34,4 @@ This will then create a list of items and prices that match that.  Click the `Sa
 <img width="711" alt="image" src="https://github.com/ff14-advanced-market-search/AzerothAuctionAssassin/assets/17516896/3686ad37-b162-4adb-8c9b-40b76a0ac079">
 
 
+</details>
